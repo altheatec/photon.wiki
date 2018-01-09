@@ -12,9 +12,9 @@ Clone the GitHUB repository and follow the installation instructions: https://gi
 
 At the end of the compilation a rpcuser ans rpcpassword are given. Put them into the ~/.photon/photon.conf file.
 
-# Working with shell commanmds
-
 ## On Windows
 On Windows there is a GUI Photon daemon named photon-qt.
 
 Download the Photon-qt application at: https://github.com/photonproject/photon/releases/
+
+# Working with shell commanmds
