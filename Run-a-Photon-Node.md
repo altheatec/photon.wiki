@@ -6,7 +6,7 @@ Here are some of the most common reasons:
 * If you want to support Photon. Running a node makes the network more robust and able to serve more wallets, more users, and more transactions.
 * If you do not want to rely on any third party to process or validate your transactions.
 
-# Downloading and installing photond:
+# Downloading and installing a full Photon node:
 ## On Linux:
 Clone the GitHUB repository and follow the installation instructions: https://github.com/photonproject/photon
 
