@@ -1,0 +1,1 @@
+Here we explain how to use the Photon API!
