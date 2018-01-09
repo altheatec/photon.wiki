@@ -17,4 +17,4 @@ On Windows there is a GUI Photon full node named photon-qt.
 
 Download the Photon-qt application at: https://github.com/photonproject/photon/releases/
 
-# Working with shell commanmds
+# Working with the full node
