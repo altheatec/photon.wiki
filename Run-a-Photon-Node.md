@@ -1,4 +1,4 @@
-Why would you want to run a Photon node? 
+# Why would you want to run a Photon node? 
 
 Here are some of the most common reasons:
 * If you are developing Photon software and need to rely on a Photon node for programmable (API) access to the network and blockchain.
@@ -6,6 +6,15 @@ Here are some of the most common reasons:
 * If you want to support Photon. Running a node makes the network more robust and able to serve more wallets, more users, and more transactions.
 * If you do not want to rely on any third party to process or validate your transactions.
 
-Downloading and installing photond:
+# Downloading and installing photond:
+## On Linux:
 Clone the GitHUB repository and follow the installation instructions: https://github.com/photonproject/photon
 
+At the end of the compilation a rpcuser ans rpcpassword are given. Put them into the ~/.photon/photon.conf file.
+
+# Working with shell commanmds
+
+## On Windows
+On Windows there is a GUI Photon daemon named photon-qt.
+
+Download the Photon-qt application at: https://github.com/photonproject/photon/releases/
