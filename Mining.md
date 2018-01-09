@@ -1,0 +1,1 @@
+Here we will explain what mining is and how to set it up!
